@@ -107,5 +107,5 @@ Practice tool only — not affiliated with MAA, AoPS, or LIVE by Po-Shen Loh.
 ## Last Updated
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-01 08:04 UTC_
+_Last updated: 2026-12-02 06:17 UTC_
 <!-- TIMESTAMP_END -->
